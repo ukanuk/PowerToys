@@ -113,6 +113,7 @@ internal static class SettingsCliHelper
             "powerdisplay" => GpoApi.GetConfiguredPowerDisplayEnabledValue(),
             "zoomit" => GpoApi.GetConfiguredZoomItEnabledValue(),
             "grabandmove" => GpoApi.GetConfiguredGrabAndMoveEnabledValue(),
+            "macaddresschanger" => GpoApi.GetConfiguredMacAddressChangerEnabledValue(),
             _ => GpoRuleConfigured.Unavailable,
         };
     }

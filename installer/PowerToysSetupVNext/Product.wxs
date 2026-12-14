@@ -53,6 +53,7 @@
       <ComponentGroupRef Id="ImageResizerComponentGroup" />
       <ComponentGroupRef Id="KeyboardManagerComponentGroup" />
       <ComponentGroupRef Id="LightSwitchComponentGroup" />
+      <ComponentGroupRef Id="MacAddressChangerComponentGroup" />
       <ComponentGroupRef Id="PeekComponentGroup" />
       <ComponentGroupRef Id="PowerRenameComponentGroup" />
       <ComponentGroupRef Id="PowerDisplayComponentGroup" />

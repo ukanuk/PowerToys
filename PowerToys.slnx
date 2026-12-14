@@ -195,6 +195,21 @@
     </Project>
     <Project Path="src/modules/AltWindowCycle/UnitTests/AltWindowCycleUnitTests.vcxproj" Id="9ebe5c3a-4a37-477e-9176-07c7cf0eba6e" />
   </Folder>
+  <Folder Name="/modules/MacAddressChanger/">
+    <Project Path="src/modules/MacAddressChanger/MacAddressChanger.Core/MacAddressChanger.Core.csproj">
+      <Platform Solution="*|ARM64" Project="ARM64" />
+      <Platform Solution="*|x64" Project="x64" />
+    </Project>
+    <Project Path="src/modules/MacAddressChanger/MacAddressChanger.Core.Tests/MacAddressChanger.Core.Tests.csproj">
+      <Platform Solution="*|ARM64" Project="ARM64" />
+      <Platform Solution="*|x64" Project="x64" />
+    </Project>
+    <Project Path="src/modules/MacAddressChanger/MacAddressChanger.Helper/MacAddressChanger.Helper.csproj">
+      <Platform Solution="*|ARM64" Project="ARM64" />
+      <Platform Solution="*|x64" Project="x64" />
+    </Project>
+    <Project Path="src/modules/MacAddressChanger/MacAddressChangerModule/MacAddressChanger.vcxproj" Id="c4e8a1d2-6b37-4f90-8e15-9a2d7c6b0e44" />
+  </Folder>
   <Folder Name="/modules/AlwaysOnTop/">
     <Project Path="src/modules/alwaysontop/AlwaysOnTop/AlwaysOnTop.vcxproj" Id="1dc3be92-ce89-43fb-8110-9c043a2fe7a2" />
     <Project Path="src/modules/alwaysontop/AlwaysOnTopModuleInterface/AlwaysOnTopModuleInterface.vcxproj" Id="48a0a19e-a0be-4256-acf8-cc3b80291af9" />

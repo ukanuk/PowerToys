@@ -21,6 +21,7 @@ This section contains documentation for individual PowerToys modules, including 
 | [Hosts File Editor](hostsfileeditor.md) | Tool for managing the system hosts file |
 | [Image Resizer](imageresizer.md) | Tool for quickly resizing images within File Explorer |
 | [Keyboard Manager](keyboardmanager/README.md) | Tool for remapping keys and keyboard shortcuts |
+| [MAC Address Changer](macaddresschanger.md) | Change a network adapter MAC address from Settings |
 | [Mouse Utilities](mouseutils/readme.md) | Collection of tools to enhance mouse and cursor functionality |
 | [Mouse Without Borders](mousewithoutborders.md) | Tool for controlling multiple computers with a single mouse and keyboard |
 | [NewPlus](newplus.md) | Context menu extension for creating new files in File Explorer |
