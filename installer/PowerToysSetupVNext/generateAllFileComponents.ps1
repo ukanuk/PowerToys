@@ -248,6 +248,10 @@ Generate-FileComponents -fileListName "WinUI3ApplicationsFiles" -wxsFilePath $PS
 Generate-FileList -fileDepsJson "" -fileListName AdvancedPasteAssetsFiles -wxsFilePath $PSScriptRoot\AdvancedPaste.wxs -depsPath "$PSScriptRoot..\..\..\$platform\Release\WinUI3Apps\Assets\AdvancedPaste"
 Generate-FileComponents -fileListName "AdvancedPasteAssetsFiles" -wxsFilePath $PSScriptRoot\AdvancedPaste.wxs
 
+# MAC Address Changer helper
+Generate-FileList -fileDepsJson "" -fileListName MacAddressChangerFiles -wxsFilePath $PSScriptRoot\MacAddressChanger.wxs -depsPath "$PSScriptRoot..\..\..\$platform\Release\MacAddressChanger"
+Generate-FileComponents -fileListName "MacAddressChangerFiles" -wxsFilePath $PSScriptRoot\MacAddressChanger.wxs
+
 #AwakeFiles
 Generate-FileList -fileDepsJson "" -fileListName AwakeImagesFiles -wxsFilePath $PSScriptRoot\Awake.wxs -depsPath "$PSScriptRoot..\..\..\$platform\Release\Assets\Awake"
 Generate-FileComponents -fileListName "AwakeImagesFiles" -wxsFilePath $PSScriptRoot\Awake.wxs

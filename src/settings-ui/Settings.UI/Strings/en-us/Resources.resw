@@ -7036,4 +7036,43 @@ Text uses the current drawing color.</value>
   <data name="MouseWithoutBorders_PairingUpdateFailed.Message" xml:space="preserve">
     <value>Pairing could not be loaded or updated. Try again.</value>
   </data>
+  <data name="MacAddressChanger.ModuleTitle" xml:space="preserve">
+    <value>MAC Address Changer</value>
+  </data>
+  <data name="MacAddressChanger.ModuleDescription" xml:space="preserve">
+    <value>Change a network adapter MAC address to a random value, a custom value, or the hardware address.</value>
+  </data>
+  <data name="Shell_MacAddressChanger.Content" xml:space="preserve">
+    <value>MAC Address Changer</value>
+  </data>
+  <data name="MacAddressChanger_EnableToggleControl_HeaderText.Header" xml:space="preserve">
+    <value>Enable MAC Address Changer</value>
+  </data>
+  <data name="MacAddressChanger_EnableToggleControl_HeaderText.Description" xml:space="preserve">
+    <value>Show adapters and allow address changes. Changing an address requires administrator approval.</value>
+  </data>
+  <data name="MacAddressChanger_AdminWarning.Text" xml:space="preserve">
+    <value>Random addresses use a locally administered unicast value (02, 06, 0A, or 0E) so more Wi-Fi drivers accept them. A custom address can be any unicast MAC. Applying a change writes the NetworkAddress registry value and disables the adapter briefly, which drops its connection. Restore deletes that value. Tunnel and kernel-debug adapters are hidden.</value>
+  </data>
+  <data name="MacAddressChanger_Refresh.Content" xml:space="preserve">
+    <value>Refresh</value>
+  </data>
+  <data name="MacAddressChanger_CustomMac.PlaceholderText" xml:space="preserve">
+    <value>Custom MAC, for example 02:11:22:33:44:55</value>
+  </data>
+  <data name="MacAddressChanger_Randomize.Content" xml:space="preserve">
+    <value>Randomize</value>
+  </data>
+  <data name="MacAddressChanger_SetCustom.Content" xml:space="preserve">
+    <value>Set custom</value>
+  </data>
+  <data name="MacAddressChanger_Restore.Content" xml:space="preserve">
+    <value>Restore</value>
+  </data>
+  <data name="MacAddressChanger_RandomizeAll.Content" xml:space="preserve">
+    <value>Randomize all</value>
+  </data>
+  <data name="MacAddressChanger_RestoreAll.Content" xml:space="preserve">
+    <value>Restore all</value>
+  </data>
 </root>

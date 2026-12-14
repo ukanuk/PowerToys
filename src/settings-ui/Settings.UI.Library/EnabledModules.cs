@@ -612,6 +612,22 @@ namespace Microsoft.PowerToys.Settings.UI.Library
             }
         }
 
+        private bool macAddressChanger; // defaulting to off
+
+        [JsonPropertyName("MacAddressChanger")]
+        public bool MacAddressChanger
+        {
+            get => macAddressChanger;
+            set
+            {
+                if (macAddressChanger != value)
+                {
+                    LogTelemetryEvent(value);
+                    macAddressChanger = value;
+                }
+            }
+        }
+
         private bool grabAndMove;
 
         [JsonPropertyName("GrabAndMove")]

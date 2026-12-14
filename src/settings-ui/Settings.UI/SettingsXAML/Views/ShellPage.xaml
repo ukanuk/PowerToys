@@ -220,6 +220,15 @@
                             AutomationProperties.AutomationId="LightSwitchNavItem"
                             Icon="{ui:BitmapIcon Source=/Assets/Settings/Icons/LightSwitch.png}" />
                         <NavigationViewItem
+                            x:Name="MacAddressChangerNavigationItem"
+                            x:Uid="Shell_MacAddressChanger"
+                            helpers:NavHelper.NavigateTo="views:MacAddressChangerPage"
+                            AutomationProperties.AutomationId="MacAddressChangerNavItem">
+                            <NavigationViewItem.Icon>
+                                <FontIcon Glyph="&#xE839;" />
+                            </NavigationViewItem.Icon>
+                        </NavigationViewItem>
+                        <NavigationViewItem
                             x:Name="PowerLauncherNavigationItem"
                             x:Uid="Shell_PowerLauncher"
                             helpers:NavHelper.NavigateTo="views:PowerLauncherPage"
